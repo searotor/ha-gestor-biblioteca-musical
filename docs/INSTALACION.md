@@ -31,7 +31,7 @@ En **Configuración > Aplicaciones > Instalar aplicación**, abre el menú de lo
 2. Comprueba que queda `local_apps/music_library_manager/config.yaml`, sin otra carpeta en medio.
 3. Quita **Samba share** al terminar si no la usas, porque puede compartir también `/media` (apartado 7).
 
-Elige una de las dos formas. Para Home Assistant son dos aplicaciones distintas, y no debe haber dos escribiendo en la misma biblioteca.
+Elige una de las dos formas. Para Home Assistant son dos aplicaciones distintas, y no debe haber dos escribiendo en la misma biblioteca. Para pasar de una a otra, sigue los pasos del [manual](../app/DOCS.md#pasar-de-una-instalación-local-al-repositorio).
 
 ## 4. Instalar
 

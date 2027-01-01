@@ -465,7 +465,30 @@ Mira la pestaña **Registro** de la aplicación. Si pides ayuda en el repositori
 
 **Al desinstalar** se pierden los permisos, el historial y la posibilidad de deshacer, y también los álbumes que estén en espera: impórtalos antes. Tu música no se toca. En la biblioteca queda la carpeta `_papelera`, que puedes borrar a mano cuando ya no la necesites.
 
-Si la aplicación se instala desde otro sitio, por ejemplo desde un repositorio en lugar de una carpeta local, para Home Assistant es otra distinta: empieza sin permisos ni historial. No tengas las dos en marcha con la misma biblioteca.
+### Pasar de una instalación local al repositorio
+
+Si copiaste la aplicación a mano y ahora la instalas desde el repositorio, para Home Assistant es **otra aplicación**. La biblioteca se comparte; lo demás empieza de cero.
+
+| Se conserva, porque está en las carpetas de red | No pasa a la nueva |
+|---|---|
+| La música, con sus etiquetas, carátulas y letras | Los permisos de cada persona |
+| Las copias completas, que siguen la misma serie | El historial y la posibilidad de deshacer |
+| Lo que hay en la papelera, aunque sin su botón de recuperar | Los álbumes en espera y las copias ligeras |
+| | Los servicios elegidos y la clave de fanart.tv |
+
+La fecha de incorporación de los álbumes que importaste puede cambiar: la nueva se guía por la fecha de los archivos.
+
+1. En la antigua, espera a que no haya nada en marcha. Importa o descarta lo que esté en espera, recupera de la papelera lo que quieras, deshaz lo que tengas pendiente y descarga las copias ligeras que te interesen.
+2. Haz una copia completa de la música y otra de Home Assistant.
+3. Copia las opciones: en la pestaña **Configuración** de la antigua, menú de los tres puntos, **Editar en YAML**. No compartas ese texto, porque lleva la clave de Music Assistant.
+4. **Detén** la antigua y desactiva **Iniciar en el arranque** y **Vigilancia**. No la desinstales todavía. Nunca tengas las dos en marcha con la misma biblioteca.
+5. Instala la nueva, pega las opciones del mismo modo e iníciala. Espera a que lea la biblioteca.
+6. Comprueba que están tus álbumes, da los permisos y prueba a editar y deshacer.
+7. Pasados unos días, desinstala la antigua.
+
+**Para volver atrás** mientras no la hayas desinstalado, detén la nueva e inicia la antigua: conserva sus permisos, su historial y lo que tenía en espera. No podrá deshacer lo que la otra haya cambiado después.
+
+Lo que quede en la papelera se puede recuperar a mano: cada carpeta de `_papelera` guarda dentro la ruta original. Muévela a su sitio desde el NAS, con la aplicación detenida.
 
 ## Palabras que se usan
 
