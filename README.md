@@ -12,11 +12,13 @@
 
 ## Por qué existe
 
-Si guardas tu música en archivos propios, [Music Assistant](https://www.music-assistant.io/) la reproduce muy bien en toda la casa. Lo que no hace es mantenerla: no edita las etiquetas de los archivos ni te deja subir un disco nuevo.
+Si usas [Music Assistant](https://www.music-assistant.io/) en Home Assistant con una biblioteca local, sabrás que los archivos hay que subirlos a mano al NAS o al disco donde guardas la música, y que las etiquetas se editan con otro programa.
 
-Eso suele acabar en manos de una sola persona, con un programa en un solo ordenador y la carpeta de red abierta a cualquier error. Un título mal puesto, una carátula que falta o un álbum duplicado se quedan así porque arreglarlo es una molestia.
+Al crecer mi biblioteca, me encontré con el problema de mantener los metadatos de la discografía que he ido adquiriendo a lo largo de los años, porque Music Assistant no se encarga de eso. Esa tarea suele acabar en manos de una sola persona, con un programa en un solo ordenador y la carpeta de red expuesta a cualquier error. Un título mal puesto, una carátula que falta o un álbum duplicado se quedan así porque arreglarlo es una molestia.
 
-Esta aplicación lo lleva a Home Assistant:
+Este gestor cubre esa carencia: facilita importar, etiquetar y mantener tu biblioteca local, y avisa a Music Assistant de los cambios. Puede usarlo cualquier persona de la casa con cuenta en Home Assistant, con los permisos que le dé un administrador.
+
+En la práctica:
 
 - **Cualquiera de la casa puede hacerlo**, desde un ordenador o un móvil, con su cuenta de Home Assistant y los permisos que le des.
 - **Nadie necesita entrar en la carpeta de red.** Todo pasa por un solo sitio, que hace los cambios de uno en uno.
