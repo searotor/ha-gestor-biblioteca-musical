@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Gestor de biblioteca musical</title>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="#0b6e8f"/>
+  <rect x="32" y="50" width="22" height="132" rx="5" fill="#8ad6f0"/>
+  <rect x="61" y="70" width="22" height="112" rx="5" fill="#f5b041"/>
+  <rect x="90" y="50" width="22" height="132" rx="5" fill="#8ad6f0"/>
+  <circle cx="172" cy="130" r="52" fill="#fff4e0"/>
+  <path d="M172 94a36 36 0 0 1 36 36M172 166a36 36 0 0 1-36-36" fill="none" stroke="#0b6e8f" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="172" cy="130" r="20" fill="#f5b041"/>
+  <circle cx="172" cy="130" r="6" fill="#0b6e8f"/>
+  <rect x="32" y="190" width="192" height="16" rx="8" fill="#fff4e0"/>
+</svg>

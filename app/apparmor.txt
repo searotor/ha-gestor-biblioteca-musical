@@ -1,0 +1,71 @@
+#include <tunables/global>
+
+# Home Assistant antepone el origen al nombre del perfil (local_music_library_manager).
+profile music_library_manager flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  network inet stream,
+  network inet6 stream,
+  network inet dgram,
+  network inet6 dgram,
+  signal (send, receive) peer=*music_library_manager,
+  signal (send) peer=*music_library_manager//media,
+  signal (receive) peer=unconfined,
+  capability chown,
+  capability fowner,
+  capability dac_override,
+
+  # Programa
+  /sbin/docker-init mrix,
+  /usr/sbin/docker-init mrix,
+  /dev/init mrix,
+  /usr/bin/python3* mrix,
+  /usr/bin/prlimit cx -> media,
+  /opt/venv/** mrix,
+  /usr/lib/** mr,
+  /usr/share/** r,
+  /lib/** mr,
+  /app/ r,
+  /app/** r,
+  /opt/ r,
+  /opt/venv/ r,
+  /etc/** r,
+  /proc/** r,
+  /sys/** r,
+  /dev/null rw,
+  /dev/urandom r,
+  /dev/shm/** rwk,
+  /tmp/ rw,
+  /tmp/** rwk,
+
+  # Datos propios
+  /data/ r,
+  /data/** rwkl,
+
+  # Carpetas de red de HA. La aplicación se limita a la que se elige en sus opciones.
+  /media/ r,
+  /media/** rwkl,
+
+  # ffmpeg y ffprobe abren archivos que nadie ha revisado: sin red, sin biblioteca, sin opciones ni base de datos.
+  profile media flags=(attach_disconnected,mediate_deleted) {
+    #include <abstractions/base>
+
+    signal (receive) peer=*music_library_manager,
+    signal (receive) peer=unconfined,
+
+    /usr/bin/prlimit mr,
+    /usr/bin/ffmpeg mrix,
+    /usr/bin/ffprobe mrix,
+    /usr/lib/** mr,
+    /lib/** mr,
+    /etc/ld.so.cache r,
+    /dev/null rw,
+    /dev/urandom r,
+    /data/staging/** rw,
+    /data/images/** rw,
+    /data/convert/** rw,
+    /data/repairs/** rw,
+    /data/edits/** r,
+    /data/restores/** r,
+  }
+}

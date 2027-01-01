@@ -1,0 +1,53 @@
+name: Gestor de biblioteca musical
+version: "0.1.0.dev15"
+slug: music_library_manager
+url: https://github.com/searotor/ha-gestor-biblioteca-musical
+stage: experimental
+description: Importa y edita los álbumes de la biblioteca compartida
+arch:
+  - amd64
+init: true
+startup: application
+boot: auto
+ingress: true
+ingress_port: 8099
+ingress_stream: true
+panel_icon: mdi:music-box-multiple-outline
+panel_title: Biblioteca musical
+panel_admin: false
+map:
+  - type: media
+    read_only: false
+options:
+  library_path: /media/musica
+  auto_import_threshold: 90
+  max_upload_mb: 2048
+  max_files: 500
+  undo_days: 90
+  lyrics_files: true
+  backup_path: ""
+  backup_days: 0
+  backup_keep: 3
+  music_assistant_url: http://d5369777-music-assistant:8095
+  music_assistant_token: ""
+schema:
+  library_path: match(^/media/[^/]+(/[^/]+)*$)
+  auto_import_threshold: int(50,100)
+  max_upload_mb: int(50,20480)
+  max_files: int(1,5000)
+  undo_days: int(1,3650)
+  lyrics_files: bool
+  backup_path: match(^(/media/[^/]+(/[^/]+)*)?$)?
+  backup_days: int(0,365)
+  backup_keep: int(1,30)
+  music_assistant_url: url?
+  music_assistant_token: password?
+backup_exclude:
+  - staging
+  - convert
+  - pace
+  - index.new
+  - images
+  - copies
+  - restores
+  - repairs

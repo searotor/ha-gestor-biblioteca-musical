@@ -1,0 +1,16 @@
+*
+!requirements.txt
+!requirements.lock
+!mlm
+!translations
+!Dockerfile
+!apparmor.txt
+!config.yaml
+!icon.png
+!logo.png
+!LICENSE
+!LICENCIAS.md
+!DOCS.md
+!README.md
+!CHANGELOG.md
+**/__pycache__

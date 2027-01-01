@@ -1,0 +1,41 @@
+configuration:
+  library_path:
+    name: Carpeta de la biblioteca
+    description: >-
+      Carpeta de red con uso «Multimedia», por ejemplo /media/musica. Tiene que ser la carpeta
+      montada, no una de dentro. Si no está montada, no se escribe nada.
+  auto_import_threshold:
+    name: Parecido mínimo para importar sin preguntar (%)
+    description: Aunque lo supere, el álbum espera si hay varias ediciones posibles o ya puede estar en la biblioteca.
+  max_upload_mb:
+    name: Tamaño máximo de una subida (MB)
+    description: Hasta 20480 (20 GB), por ejemplo para vídeos. Un ZIP puede ocupar el doble al descomprimirse.
+  max_files:
+    name: Número máximo de archivos por subida
+  undo_days:
+    name: Días para poder deshacer una edición
+    description: >-
+      Hasta entonces se guardan en Home Assistant las etiquetas, carátulas y letras anteriores.
+      No se guarda el audio.
+  lyrics_files:
+    name: Guardar las letras también en un archivo .lrc
+    description: Además de en las etiquetas. Music Assistant lee ese archivo como letra sincronizada.
+  backup_path:
+    name: Carpeta de las copias completas (opcional)
+    description: >-
+      Otra carpeta de red con uso «Multimedia», por ejemplo /media/copias. Mejor en otro equipo
+      o disco que la biblioteca.
+  backup_days:
+    name: Días entre copias completas automáticas
+    description: Se hacen de madrugada. Con 0, solo cuando alguien las pida.
+  backup_keep:
+    name: Cuántas copias completas se conservan
+  music_assistant_url:
+    name: Dirección de Music Assistant
+    description: La que viene puesta sirve si Music Assistant es una aplicación de este Home Assistant.
+  music_assistant_token:
+    name: Clave de Music Assistant (opcional)
+    description: >-
+      Para que muestre los cambios enseguida. Se crea en Music Assistant, en Ajustes > Perfil > Seguridad,
+      con un usuario administrador, y caduca al año. Sin ella, los cambios aparecen cuando Music
+      Assistant sincroniza por su cuenta.
